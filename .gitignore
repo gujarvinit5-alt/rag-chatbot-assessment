@@ -1,0 +1,23 @@
+# --- Python Basics ---
+__pycache__/
+*.pyc
+
+# --- Virtual Environment ---
+venv/
+env/
+.venv/
+
+# --- Environment Variables (CRITICAL: Protects your API Key) ---
+.env
+
+# --- Project Specific ---
+# Ignore the local vector database (it's large and can be rebuilt)
+vector_store/
+faiss_index/
+
+# Ignore uploaded files folder
+uploads/
+
+# --- IDE Settings ---
+.vscode/
+.idea/
